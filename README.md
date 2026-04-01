@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning Prompt engineering and AI engineering<br>🔭 I’m currently working as Data Analyst on @NTT Data North America<br>
+🌱 I’m currently learning Prompt engineering and AI engineering<br>🔭 I’m currently working as Data Analyst on NTT Data North America<br>
 
 
 ## 🌐 Socials:
